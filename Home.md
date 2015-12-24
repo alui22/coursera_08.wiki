@@ -1,6 +1,3 @@
-Welcome to the coursera_08 wiki!
-
-
 #Coursera Machine Learning
 #December 2015
 #Course Project
@@ -33,7 +30,7 @@ plot(pmltrain$accel_forearm_y, col=pmltrain$classe)
 #Cross Validate
 
 
-#PCA
+#RF Model
 inTrain <- createDataPartition(y=pmltrain$classe, p=0.1, list=F)
 
 train <- pmltrain[inTrain,]
